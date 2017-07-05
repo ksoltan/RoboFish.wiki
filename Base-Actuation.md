@@ -7,7 +7,7 @@ The fish is actuated using magnet-in-coil (MIC) actuators. By fixing the coil an
 ## Propulsor
 The coil is held fixed inside of a propulsor case. To harness the rotation of the magnet, it is glued inside of a hinge. The hinge can only rotate with the magnet. Two posts inside of the propulsor prevent side to side movement and rotation. Two tiny plugs that are glued to each post stop the hinge from moving up and down.
 
-<img src="https://github.com/ksoltan/RoboFish/blob/documentation/cross_section_propulsor_labeled.png" width="40%"> <img src="https://github.com/ksoltan/RoboFish/blob/documentation/exploded_view_propulsor.PNG" width="40%">
+<img src="https://github.com/ksoltan/RoboFish/blob/documentation/cross_section_propulsor_labeled.png" width="48%"> <img src="https://github.com/ksoltan/RoboFish/blob/documentation/exploded_view_propulsor.PNG" width="35%">
 
 ![Labeled Section View](https://github.com/ksoltan/RoboFish/blob/documentation/cross_section_propulsor_labeled.png)![Exploded View](https://github.com/ksoltan/RoboFish/blob/documentation/exploded_view_propulsor.PNG)
 IMAGE OF ASSEMBLY
