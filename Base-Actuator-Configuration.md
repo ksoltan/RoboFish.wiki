@@ -1,3 +1,8 @@
 # Actuation
 ## MIC
-The fish is actuated using magnet-in-coil (MIC) actuators. By fixing the coil and alternating the direction of current through it, its magnetic field flips. A magnet, placed in the center of the coil, will try to align its permanent magnetic field with that of the coil's, making the magnet rotate. The rotation of the magnet is harnessed by encasing it in a hinge. The coil is held fixed inside of a propulsor case
+The fish is actuated using magnet-in-coil (MIC) actuators. By fixing the coil and alternating the direction of current through it, its magnetic field flips. A magnet, placed in the center of the coil, will try to align its permanent magnetic field with that of the coil's, making the magnet rotate. The appeal of the MIC for actuation, as opposed to servos, piezo-electric, or shape-memory alloys, is its cheap cost and simplicity. The MIC configuration can also be immersed in water and you need to only waterproof the connection between the coil (two thin wires) and the controller.
+## Propulsor
+The coil is held fixed inside of a propulsor case. To harness the rotation of the magnet, it is glued inside of a hinge. The hinge can only rotate with the magnet. Two posts inside of the propulsor prevent side to side movement and rotation. Two tiny plugs that are glued to each post stop the hinge from moving up and down.
+IMAGE OF ASSEMBLY
+## H-Bridge
+An H-Bridge is a simple circuit that flips pairs of switches to pass current in a certain direction.
