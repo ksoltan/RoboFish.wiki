@@ -4,6 +4,7 @@
     + ## Snap-in Hinge
     + ## Hinge Designs
 * ## Soft Skin
+    + ## Soft Skin Actuation
     + ## First Molds
     + ## Acorn Socks
     + ## Halves
