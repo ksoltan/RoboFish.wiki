@@ -9,4 +9,4 @@ To alternate the current passing through the coil, an H-bridge is used (circuit 
 
 [![H-Bridge](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/images/current-fwd.gif)](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/)
 
-We are using the [SN754410 Quadruple Half-H Driver](http://www.ti.com/lit/ds/symlink/sn754410.pdf), an IC that can independently control two H-bridges.
+We are using the [SN754410 Quadruple Half-H Driver](http://www.ti.com/lit/ds/symlink/sn754410.pdf), an IC that can independently control two H-bridges. A simple program on an Arduino Pro-Mini controls the opening and closing of the proper switches and the timing of the alteration.
