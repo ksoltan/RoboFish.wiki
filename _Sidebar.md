@@ -1,7 +1,7 @@
 * ## [[Home|Home]]
 * ## Actuation
     + ## [[Base Actuation|Base-Actuation]]
-    + ## Snap-in Hinge
+    + ### Snap-in Hinge
     + ## Hinge Designs
 * ## Soft Skin
     + ## [[Materials|Materials]]
