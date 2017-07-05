@@ -4,7 +4,7 @@
     + ## Snap-in Hinge
     + ## Hinge Designs
 * ## Soft Skin
-    + ## Materials
+    + ## [[Materials|Materials]]
     + ## Soft Skin Actuation
     + ## First Molds
     + ## Acorn Socks
