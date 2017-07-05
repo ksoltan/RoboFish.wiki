@@ -14,6 +14,7 @@ To alternate the current passing through the coil, an H-bridge is used (circuit 
 
 [![H-Bridge](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/images/current-fwd.gif)](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/)
 
-We are using the [SN754410 Quadruple Half-H Driver](http://www.ti.com/lit/ds/symlink/sn754410.pdf), an IC that can independently control two H-bridges (it has 4 half bridges which control current in only one direction). A simple program on an Arduino Pro-Mini controls the opening and closing of the proper switches and the timing of the alteration.
+We are using the [SN754410 Quadruple Half-H Driver](http://www.ti.com/lit/ds/symlink/sn754410.pdf), an IC that can independently control two H-bridges (it has 4 half bridges which control current in only one direction). A simple program on an Arduino Pro-Mini board controls the opening and closing of the proper switches and the timing of the alteration. A 3.7V 400mAh Li-Po battery powers the board.
 
 TAKE VIDEO OF JUST THE PROPULSOR MOVING, NO RUBBER BANDS.
+ADD CIRCUIT DIAGRAM + PHOTO OF FULL CIRCUIT
