@@ -5,4 +5,7 @@ The fish is actuated using magnet-in-coil (MIC) actuators. By fixing the coil an
 The coil is held fixed inside of a propulsor case. To harness the rotation of the magnet, it is glued inside of a hinge. The hinge can only rotate with the magnet. Two posts inside of the propulsor prevent side to side movement and rotation. Two tiny plugs that are glued to each post stop the hinge from moving up and down.
 IMAGE OF ASSEMBLY
 ## H-Bridge
-An H-Bridge is a simple circuit that flips pairs of switches to pass current in a certain direction.
+To alternate the current passing through the coil, an H-bridge circuit is used. 
+
+
+http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/
