@@ -9,7 +9,7 @@ The coil is held fixed inside of a propulsor case. To harness the rotation of th
 
 <img src="https://github.com/ksoltan/RoboFish/blob/documentation/cross_section_propulsor_labeled.png" width="50%">
 
-<img src="https://github.com/ksoltan/RoboFish/blob/documentation/exploded_view_propulsor.png" width="50%">
+<img src="https://github.com/ksoltan/RoboFish/blob/documentation/exploded_view_propulsor.PNG" width="50%">
 
 ![Labeled Section View](https://github.com/ksoltan/RoboFish/blob/documentation/cross_section_propulsor_labeled.png)![Exploded View](https://github.com/ksoltan/RoboFish/blob/documentation/exploded_view_propulsor.PNG)
 IMAGE OF ASSEMBLY
