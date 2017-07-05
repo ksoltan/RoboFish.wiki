@@ -5,8 +5,8 @@ The fish is actuated using magnet-in-coil (MIC) actuators. By fixing the coil an
 The coil is held fixed inside of a propulsor case. To harness the rotation of the magnet, it is glued inside of a hinge. The hinge can only rotate with the magnet. Two posts inside of the propulsor prevent side to side movement and rotation. Two tiny plugs that are glued to each post stop the hinge from moving up and down.
 IMAGE OF ASSEMBLY
 ## H-Bridge
-To alternate the current passing through the coil, an H-bridge circuit is used. If the left high side and right low side switches are the only closed switches, the current will flow from left to right across the coil or motor. If the right high side and the left low side switches are the only closed switches, the current flows in the opposite way, right to left, across the coil. By controlling which pair of switches is closed, you can create an alternating current across the coil and control its magnetic field direction.
+To alternate the current passing through the coil, an H-bridge is used (circuit schematic below). If the left high side and right low side switches are the only closed switches, the current will flow from left to right across the coil or motor. If the right high side and the left low side switches are the only closed switches, the current flows in the opposite way, right to left, across the coil. By controlling which pair of switches is closed, you can create an alternating current across the coil and control its magnetic field direction.
 
 [![H-Bridge](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/images/current-fwd.gif)](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/)
 
-http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/
+We are using the [SN754410 Quadruple Half-H Driver](http://www.ti.com/lit/ds/symlink/sn754410.pdf), an IC that can independently control two H-bridges.
