@@ -6,6 +6,6 @@ The coil is held fixed inside of a propulsor case. To harness the rotation of th
 IMAGE OF ASSEMBLY
 ## H-Bridge
 To alternate the current passing through the coil, an H-bridge circuit is used. 
-![H-Bridge](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/images/current-fwd.gif)
+<p align="center">![H-Bridge](http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/images/current-fwd.gif)</p>
 
 http://www.mcmanis.com/chuck/robotics/tutorial/h-bridge/
