@@ -1,4 +1,3 @@
-# HOME
-
-# ACTUATION
-## [[Base Actuation|Base-Actuation]]
+* ## [[Home|Home]]
+* ## Actuation
+    + ## [[Base Actuation|Base-Actuation]]
