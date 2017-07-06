@@ -1,6 +1,8 @@
-Liu and Hu's paper, _Biological Inspiration: From Carangiform Fish to Multi-Joint Robotic Fish_, describes an algorithm for approximating a smooth swimming pattern with a multi-jointed fish.
+A real fish is flexible and its movement is modeled with a smooth, continuous function, often a sinusoid. To replicate its movement in a robotic, multi-jointed fish, the smooth function needs to be discretized to find where each of the joints should be positioned to best approximate the movement. One of the possible advantages of putting a soft skin around these rigid linkages is that its disc
 
 A multi-jointed fish can be thought of as a discrete body because it is composed of a finite number of rigid linkages. A real fish is flexible, and functions modeling its swimming pattern are often sinusoidal. To try to replicate the smooth pattern with a rigid body, the function needs to be approximated and discretized. One of the potentials of having a smooth skin surrounding a multi-jointed fish is turning the discrete approximation into a smooth one...
+
+Liu and Hu's paper, _Biological Inspiration: From Carangiform Fish to Multi-Joint Robotic Fish_, describes an algorithm for approximating a smooth swimming pattern with a multi-jointed fish.
 
 The idea of this algorithm is to take a discrete body, i.e. a multi-jointed fish, and find the best approximation of where each joint should be to approximate a sinusoid that defines the motion that the fish should make.
 
