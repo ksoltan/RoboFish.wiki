@@ -10,5 +10,5 @@
     + ### Acorn Socks
     + ### Halves
 * ## Swimming Motion
-    + ### Discretizing Motion
+    + ### [[Discretizing Motion|Discretizing-Motion]]
     + ### In-Air Control
