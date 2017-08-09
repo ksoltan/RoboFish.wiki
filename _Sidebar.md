@@ -9,6 +9,6 @@
     + ### First Molds
     + ### Acorn Socks
     + ### Halves
-* ## Swimming Motion
+* ## Swimming Motion Control
     + ### [[Discretizing Motion|Discretizing-Motion]]
-    + ### In-Air Control
+    + ### MATLAB Code How To
