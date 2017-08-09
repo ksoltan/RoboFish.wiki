@@ -29,8 +29,6 @@ mean_error.m
 root_mean_square_error.m
 
 ## discretize_posture
-/*
-   Function: discretize_posture
 
    Generates the best approximation based on the given error function of
    a set of straight discrete joints and a posture (given by a time and a
@@ -54,4 +52,3 @@ root_mean_square_error.m
    See Also:
 
       <get_posture>
-*/
