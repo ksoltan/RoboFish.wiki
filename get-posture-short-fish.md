@@ -1,7 +1,7 @@
 # get_posture_short_fish
 
    Describes the posture function of the second fish (short and white).
-   Taylored to joint_lengths = [24.55, 26.1, 25, 25] (lengths in mm)
+   Taylored to joint_lengths = [24.55, 26.1, 25, 25] (lengths in _**mm**_)
 
    ### Parameters:
 
