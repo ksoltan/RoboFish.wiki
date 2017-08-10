@@ -1,7 +1,7 @@
 # get_posture_long_fish
 
    Describes the posture function of the first fish (long and blue).
-   Taylored to joint_lengths = [6.28, 4.796, 4.28, 7.219] (lengths in cm)
+   Taylored to joint_lengths = [6.28, 4.796, 4.28, 7.219] (lengths in _**cm**_)
 
    ### Parameters:
 
