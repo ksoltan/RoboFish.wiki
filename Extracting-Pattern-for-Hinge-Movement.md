@@ -5,7 +5,7 @@ The joint approximation algorithm described in Liu and Hu's paper, _Biological I
 
 ## How it works
 
-<img src=https://github.com/ksoltan/RoboFish/blob/documentation/liu_hu_fish_approximation_definition.PNG width="50%">
+<img src=https://github.com/ksoltan/RoboFish/blob/documentation/liu_hu_fish_approximation_definition.PNG width="70%">
 
 * Each joint has a start point, a cross point where it intersects the posture function, and an end point. The Liu and Hu algorithm does not require the end point to be on the function. The first joint's start point is always at (0, 0), while the rest of the joints are oriented in the +x horizontal direction. The end point of a joint is the start point of the next joint.
 * The goal of the algorithm is to produce the optimal orientation of the joints to mimic the smooth posture function. Optimal is defined as minimizing the [[mean error|mean-error]] between the joints and the posture function.
@@ -27,15 +27,12 @@ To implement the approximated motion of the joints on the fish we are using an A
 * If you want the timing between the joints you can directly plug into the Arduino, run [[get_deflection_pattern|get-deflection-pattern]] with the joint lengths and the posture function. A sample output could be below:
 
 
-	`>> get_deflection_pattern([24.55, 26.1, 25, 25], @get_posture_short_fish)
-	`
-		`ans =
-
-    		`3.0000    0.0726   29.6189
-    
-    		`1.0000    0.0247   16.1928
-    
-    		`2.0000    0.0695   29.4735
+	`>> get_deflection_pattern([24.55, 26.1, 25, 25], @get_posture_short_fish)`
+	
+		ans =  
+    		3.0000    0.0726   29.6189  
+    		1.0000    0.0247   16.1928  
+    		2.0000    0.0695   29.4735  
 
 * The sample output is interpretted as so:
 	+ The order of the joints is 3, 1, 2, 3, 1, 2...
@@ -49,7 +46,7 @@ To use this information on the Arduino:
 
 ![Small fish (Clink) joint motion](https://github.com/ksoltan/RoboFish/blob/joint_deflection/short_fish_joint_motion_approx_vs_original.png)
 
-	+ After the 3rd (red) joint reaches a peak, the next critical point is blue trough, and then the magenta peak. Therefore, the pattern is 3, 1, 2, 3, 1, 2: peak, trough, peak, trough, peak, trough, peak trough... Intuitively, the order of the joints is 1, 2, 3..., or trough, peak, trough..., so the first and third joint move in the same direction while the second one moves opposite. Set joint_directions to reflect this: 010 means left, right, left, while 000 means all left.
++ After the 3rd (red) joint reaches a peak, the next critical point is blue trough, and then the magenta peak. Therefore, the pattern is 3, 1, 2, 3, 1, 2: peak, trough, peak, trough, peak, trough, peak trough... Intuitively, the order of the joints is 1, 2, 3..., or trough, peak, trough..., so the first and third joint move in the same direction while the second one moves opposite. Set joint_directions to reflect this: 010 means left, right, left, while 000 means all left.
 
 MATLAB was initially used to implement the joint approximation algorithm described in Liu and Hu's paper 
 1) Dimensions of joints
