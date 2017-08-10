@@ -1,6 +1,5 @@
 # discretize_posture
 
-
    Generates the best approximation of how to positing a set of straight,
    discrete joints to mimic a posture based on the given error function.
 
