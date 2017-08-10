@@ -11,4 +11,4 @@
     + ### Halves
 * ## Swimming Motion Control
     + ### [[Discretizing Motion|Discretizing-Motion]]
-    + ### MATLAB Code How To
+    + ### [[MATLAB Function Descriptions|Matlab-Function-Descriptions]]
