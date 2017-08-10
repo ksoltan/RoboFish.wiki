@@ -1,4 +1,5 @@
 * ## [[Home|Home]]
+* ## [[Project Materials|Project-Materials]]
 * ## Actuation
     + ### [[Base Actuation|Base-Actuation]]
     + ### Snap-in Hinge
@@ -10,5 +11,5 @@
     + ### Acorn Socks
     + ### Halves
 * ## Swimming Motion Control
-    + ### [[Discretizing Motion|Discretizing-Motion]]
+    + ### [[Code How|Approximation-And-Control]]
     + ### [[MATLAB Function Descriptions|Matlab-Function-Descriptions]]

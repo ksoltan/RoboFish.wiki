@@ -22,9 +22,11 @@ To implement the approximated motion of the joints on the fish we are using an A
 ## How it works
 
 ## How to run it
-* If you only want to track the movement of the hinges, run [[get_all_deflection_angles|get-all-deflection-angles]] with the output from the discretization algorithm (joint_points).
-* If you want the characteristics of the sinusoidal approximation of the hinge movement pattern, run [[generate_deflection_sequence|generate-deflection-sequence]] with the joint lengths and the posture function that you want them to approximate. A graph is also generated showing the original and approximated trajectories of all joints.
-* If you want the timing between the joints you can directly plug into the Arduino, run [[get_deflection_pattern|get-deflection-pattern]] with the joint lengths and the posture function. A sample output could be below:
+1) Track the movement of the hinge: run [[get_all_deflection_angles|get-all-deflection-angles]] with the output from the discretization algorithm (joint_points).
+
+2) Get the wave characteristics of sinusoidal approximation of hinge movement: pattern run [[generate_deflection_sequence|generate-deflection-sequence]] with the joint lengths and the posture function that you want them to approximate. A graph is also generated showing the original and approximated trajectories of all joints.
+
+3) Get the timing between the joints you can directly plug into the Arduino: run [[get_deflection_pattern|get-deflection-pattern]] with the joint lengths and the posture function. A sample output could be below:
 
 
 	`>> get_deflection_pattern([24.55, 26.1, 25, 25], @get_posture_short_fish)`
