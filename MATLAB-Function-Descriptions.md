@@ -1,4 +1,5 @@
 # MATLAB Function Descriptions
+All functions are tested in the test function: [joint_deflection_tests](https://github.com/ksoltan/RoboFish/blob/joint_deflection/joint_deflection_tests.m). If you add any new functions or make modifications, add new tests and run all.
 
 * ## Main Functions
 	+ ### [[discretize_posture.m|discretize-posture]]
