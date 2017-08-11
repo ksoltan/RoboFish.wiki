@@ -17,4 +17,6 @@
 
    ### See Also:
 
-      [[mean_error|mean-error]]
+***
+
+[[mean_error|mean-error]]
