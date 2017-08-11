@@ -17,4 +17,6 @@
 
    ### See Also:
 
-      [[discretize_posture|discretize-posture]]
+***
+
+[[discretize_posture|discretize-posture]]
