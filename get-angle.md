@@ -15,4 +15,6 @@
 
    ### See Also:
 
-      [atan2d](https://www.mathworks.com/help/matlab/ref/atan2d.html)
+***
+
+[atan2d](https://www.mathworks.com/help/matlab/ref/atan2d.html)
