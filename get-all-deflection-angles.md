@@ -17,4 +17,4 @@
 
 ***
 
-[[get_deflection_angle|get-deflection-angle]]
+**[[get_deflection_angle|get-deflection-angle]]**

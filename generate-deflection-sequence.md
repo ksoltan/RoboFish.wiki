@@ -17,4 +17,4 @@
 
 ***
 
-[[get_all_deflection_angles|get-all-deflection-angles]], [[get_posture|get-posture]]
+**[[get_all_deflection_angles|get-all-deflection-angles]], [[get_posture|get-posture]]**

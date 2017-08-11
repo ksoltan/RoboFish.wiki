@@ -6,6 +6,7 @@
 	+ ### [[joint_deflection_animation.m|joint-deflection-animation]]
 * ## Application Specific Helper Functions
 	+ ### [[get_all_deflection_angles.m|get-all-deflection-angles]]
+	+ ### [[get_deflection_pattern|get-deflection-pattern]]
 	+ ### [[get_posture.m|get-posture]]
 	+ ### [[get_posture_long_fish.m|get-posture-long-fish]]
 	+ ### [[get_posture_short_fish.m|get-posture-short-fish]]
