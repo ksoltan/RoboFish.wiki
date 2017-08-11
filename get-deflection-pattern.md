@@ -20,4 +20,4 @@
 
    ### See Also:
 
-      <[[generate_deflection_sequence|generate-deflection-sequence]]>
+      [[generate_deflection_sequence|generate-deflection-sequence]]
