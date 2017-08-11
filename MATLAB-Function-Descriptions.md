@@ -1,5 +1,5 @@
 # MATLAB Function Descriptions
-[Link to repo.](https://github.com/ksoltan/RoboFish/tree/joint_deflection)
+## [Link to relevant repo.](https://github.com/ksoltan/RoboFish/tree/joint_deflection)
 * ## Main Functions
 	+ ### [[discretize_posture.m|discretize-posture]]
 	+ ### [[generate_deflection_sequence.m|generate-deflection-sequence]]
