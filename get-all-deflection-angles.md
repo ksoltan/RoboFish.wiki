@@ -15,4 +15,4 @@
 
    ### See Also:
 
-      <get_deflection_angle>
+      <[[get_deflection_angle|get-deflection-angle]]>

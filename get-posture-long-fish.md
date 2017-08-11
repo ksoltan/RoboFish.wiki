@@ -16,4 +16,4 @@
 
    ### See Also:
 
-      <get_posture>
+      <[[get_posture|get-posture]]>

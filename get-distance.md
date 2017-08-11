@@ -13,4 +13,4 @@
 
    ### See Also:
 
-      <discretize_posture>
+      <[[discretize_posture|discretize-posture]]>

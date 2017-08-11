@@ -15,4 +15,4 @@
 
    ### See Also:
 
-      <all_deflection_angles>, <discretize_posture>
+      <[[all_deflection_angles|all-deflection-angles]]>, <[[get_posture|get-posture]]>
