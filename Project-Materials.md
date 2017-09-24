@@ -25,10 +25,13 @@
 ## Electronics
 * H-bridges (2 per fish)
 * Coils (6 per fish)
-* Arduino Pro Mini
+* Arduino Pro Mini and FTDI board
 * Protoboard
 * Thinner wires (for 3.3V)
 * Thicker wires (for >5V)
 * Header pins (male + female)
 * Heat shrink
 * Soldering equipment
+* Multimeter
+* Oscilloscope and Power Supply
+* 3.3V battery
