@@ -1,7 +1,7 @@
 You may be wondering why all of the MATLAB functions are needed and what they actually do. The MATLAB code performs three tasks: allows to simulate the posture function best to approximate with joint length configuration, get a discrete approximation, approximate each joint intersection (hinge)'s motion, and get the timing pattern.
 
 # Discrete Joint Approximation
-The joint approximation algorithm described in Liu and Hu's paper, _Biological Inspiration: From Carangiform Fish to Multi-Joint Robotic Fish_, is reproduced in the [[discretize_posture|discretize-posture]] function. Because we are using a multi-jointed, and therefore discrete, fish, we need a way to approximate the continuous [[posture function|posture-function]] that describes an ideal swimming gait.
+The joint approximation algorithm described in Liu and Hu's paper, _Biological Inspiration: From Carangiform Fish to Multi-Joint Robotic Fish_, is reproduced in the [[discretize_posture|discretize-posture]] function. Because we are using a multi-jointed, and therefore discrete, fish, we need a way to approximate the continuous [[posture function|get-posture-short-fish]] that describes an ideal swimming gait.
 
 ## How it works
 
