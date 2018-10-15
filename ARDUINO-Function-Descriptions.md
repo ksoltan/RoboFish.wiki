@@ -1,4 +1,4 @@
-#ARDUINO Sketch Descriptions
+# ARDUINO Sketch Descriptions
 
 * ## Main Sketches
 	+ ### [[joint_wave|joint-wave]]
